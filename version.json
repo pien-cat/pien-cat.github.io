@@ -1,6 +1,6 @@
 {
-    "version":  "1.15.1",
-    "zip":  "https://github.com/pien-cat/pienificator/releases/download/v1.15.1/pienify-1.15.1.zip",
-    "sha256":  "890a8aa9c34ff312f274b6966f28c4adba20d696db4eae22003115d1b2309c24",
-    "notes":  "Fix: the work window now shows live progress, status and a timer while winget and WSL install, and the UI no longer freezes during long steps."
+    "version":  "1.15.2",
+    "zip":  "https://github.com/pien-cat/pienificator/releases/download/v1.15.2/pienify-1.15.2.zip",
+    "sha256":  "5950df84c48791b20a5dbbcc1855b0124d9047f403349924b25d991b24b5bd3a",
+    "notes":  "Fix: pien.cmd -uninstall -yes no longer waits for Enter."
 }
