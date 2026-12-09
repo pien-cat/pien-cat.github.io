@@ -1,0 +1,19 @@
+& {
+    $ErrorActionPreference = 'Stop'
+    $ProgressPreference = 'SilentlyContinue'
+    [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
+    $m = Invoke-RestMethod 'https://pien-cat.github.io/version.json' -UseBasicParsing
+    $dir = Join-Path ([IO.Path]::GetTempPath()) "pienify-get-$($m.version)"
+    $zip = "$dir.zip"
+    Write-Host "  Pienify! $($m.version): downloading..." -ForegroundColor Magenta
+    Invoke-WebRequest $m.zip -OutFile $zip -UseBasicParsing
+    if ((Get-FileHash $zip -Algorithm SHA256).Hash -ne $m.sha256) {
+        Remove-Item $zip -Force
+        throw 'SHA256 mismatch, nothing was run'
+    }
+    if (Test-Path $dir) { Remove-Item $dir -Recurse -Force }
+    Add-Type -AssemblyName System.IO.Compression.FileSystem
+    [IO.Compression.ZipFile]::ExtractToDirectory($zip, $dir)
+    Remove-Item $zip -Force
+    & powershell.exe -NoProfile -ExecutionPolicy Bypass -File (Join-Path $dir 'bootstrap.ps1')
+}
