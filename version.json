@@ -1,6 +1,6 @@
 {
-    "version":  "1.15.3",
-    "zip":  "https://github.com/pien-cat/pienificator/releases/download/v1.15.3/pienify-1.15.3.zip",
-    "sha256":  "26310c7bcf010bbf8e1d0d0dbdb5155a056dc93c9cb8ebf9c76debc42a5acb26",
-    "notes":  "Fix: WSL is not treated as ready while Windows waits for a reboot, distro installs are verified afterwards instead of trusting the exit code, and winget/WSL output is logged to logs/commands.log."
+    "version":  "1.15.4",
+    "zip":  "https://github.com/pien-cat/pienificator/releases/download/v1.15.4/pienify-1.15.4.zip",
+    "sha256":  "8e56096c3c3a579bebeba4b7938ddc81de999d345939eb9a1b76bd4d4fe24145",
+    "notes":  "Credits: the NSO buy link now points to the official page https://whysoserious.jp/needy/en/"
 }
