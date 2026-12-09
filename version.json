@@ -1,6 +1,6 @@
 {
-    "version":  "1.15.2",
-    "zip":  "https://github.com/pien-cat/pienificator/releases/download/v1.15.2/pienify-1.15.2.zip",
-    "sha256":  "5950df84c48791b20a5dbbcc1855b0124d9047f403349924b25d991b24b5bd3a",
-    "notes":  "Fix: pien.cmd -uninstall -yes no longer waits for Enter."
+    "version":  "1.15.3",
+    "zip":  "https://github.com/pien-cat/pienificator/releases/download/v1.15.3/pienify-1.15.3.zip",
+    "sha256":  "26310c7bcf010bbf8e1d0d0dbdb5155a056dc93c9cb8ebf9c76debc42a5acb26",
+    "notes":  "Fix: WSL is not treated as ready while Windows waits for a reboot, distro installs are verified afterwards instead of trusting the exit code, and winget/WSL output is logged to logs/commands.log."
 }
