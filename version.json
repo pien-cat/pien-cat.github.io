@@ -1,6 +1,6 @@
 {
-    "version":  "1.15.0",
-    "zip":  "https://github.com/pien-cat/pienificator/releases/download/v1.15.0/pienify-1.15.0.zip",
-    "sha256":  "e2360ee8bf34d97e3adc8432b8b3a6fc744b3f145dd86a62f7df92efe0fa8e0d",
-    "notes":  "X.Y.Z versioning from here on. Cleaning TUI with undo journal and templates, English and Russian UI, welcome window and guide, always-maximized option, addons: PowerShell 7, PowerToys, StartAllBack / Open-Shell, WSL with distros, usbipd-win, USB forward agent."
+    "version":  "1.15.1",
+    "zip":  "https://github.com/pien-cat/pienificator/releases/download/v1.15.1/pienify-1.15.1.zip",
+    "sha256":  "890a8aa9c34ff312f274b6966f28c4adba20d696db4eae22003115d1b2309c24",
+    "notes":  "Fix: the work window now shows live progress, status and a timer while winget and WSL install, and the UI no longer freezes during long steps."
 }
